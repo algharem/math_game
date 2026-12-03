@@ -151,3 +151,33 @@ adb devices -l   # after connecting device
 ```
 
 Then perform **device cleanup check** from section 2 before any new fixtest install. Report only executed results with command output/evidence.
+
+## 10) Remote server task queue (ordered)
+
+1. **Repo sanity**
+   - Confirm `HEAD` and worktree; do not reset, clean, or overwrite staged/untracked user work.
+   - Confirm `android/app/build.gradle` still uses `com.sgs.kids_math_heros`.
+2. **Local quality gate**
+   - `flutter pub get`
+   - `flutter analyze`
+   - `flutter test`
+   - `flutter build apk --release`
+   - Record actual command output; do not claim success from memory.
+3. **Device reconnect / cleanup first**
+   - Connect SM-G970U; verify serial/transport.
+   - Check for `com.sgs.kids_math_heros.fixtest`; uninstall **only** fixtest if present.
+   - Restore screen timeout to `600000` if it is still `2147483647`.
+   - Remove `/sdcard/ui.xml`, `/sdcard/shot.png`, and stale host temp APK/scripts.
+   - Verify original `com.sgs.kids_math_heros` signature/timestamps are unchanged.
+4. **Only if the screen is awake/unlocked and focus is stable**
+   - Build temporary fixtest APK, revert `build.gradle` immediately, install fixtest.
+   - Student `student1` / `111111` → Settings → Biometric: verify enable, cancel, and Arabic failure messages.
+   - Student home → `امتحان حسب المواضيع`: verify prompt font/layout and RTL.
+   - Parent `123456` → Management → Backup: verify SAF export/import/restore, `content://`, validation, and pre-restore safety backup.
+   - Capture screenshots/logcat/UI dumps for every claimed result.
+5. **Cleanup again**
+   - Uninstall fixtest, remove temp artifacts, restore device settings, verify original app unchanged.
+6. **Close out**
+   - Update this handoff with real evidence and check off section 8 items only when executed.
+   - Commit local doc/evidence changes; **do not push** unless explicitly asked.
+   - If the device cannot be cleaned or kept awake, stop and report the exact blocker instead of fabricating results.
