@@ -225,4 +225,42 @@ void main() {
       isEmpty,
     );
   });
+
+  test('parking Grade 7 Part 2 keeps saved selections and blocked flags',
+      () async {
+    final file = File(
+      '/tmp/opencode/g7p2_park_${DateTime.now().microsecondsSinceEpoch}.sqlite',
+    );
+    addTearDown(() {
+      if (file.existsSync()) file.deleteSync();
+    });
+
+    var db = AppDatabase.forTesting(NativeDatabase(file));
+    final profile = await db.insertProfile(
+      name: 'طالب السابع',
+      avatarIndex: 0,
+      schoolGrade: 7,
+    );
+    await db.saveTopicSelection(
+      profileId: profile.id,
+      grade: 7,
+      part: 2,
+      topicIds: const ['g7_p2_t1'],
+    );
+    await db.close();
+
+    // Reopen so beforeOpen re-seeds the parked flags over the saved selection.
+    db = AppDatabase.forTesting(NativeDatabase(file));
+    addTearDown(db.close);
+
+    final topics = await db.getCurriculumTopics(grade: 7, part: 2);
+    expect(topics, hasLength(4));
+    expect(topics.every((topic) => !topic.generationReady), isTrue);
+
+    expect(
+      await db.getTopicSelection(profileId: profile.id, grade: 7, part: 2),
+      ['g7_p2_t1'],
+    );
+    expect((await db.getProfile(profile.id))!.schoolGrade, 7);
+  });
 }

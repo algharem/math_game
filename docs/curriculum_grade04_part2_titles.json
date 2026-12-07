@@ -1,0 +1,556 @@
+{
+  "meta": {
+    "title": "Grade 4 Part 2 Units 5–8 — TOC-derived title outline",
+    "date": "2026-11-23",
+    "sourcePdf": "source_pdfs/grade_04/g04_math_p2__1oA8lfPyUp3enLnknwriMCx_7bxEFo_pW.pdf",
+    "sourcePdfPageCount": 154,
+    "method": "Arabic-only OCR of TOC PDF pages 6–7; digit OCR discarded; no Vision models",
+    "authority": "Official Yemeni Ministry of Education mathematics textbook",
+    "containsQuestions": false,
+    "printedPageRefsVerified": false,
+    "pageRefStatus": "unverified_page_ref",
+    "manualReviewWorksheet": "docs/curriculum_grade04_part2_manual_review_worksheet.md",
+    "companionReport": "docs/curriculum_grade04_part2_toc_extraction.md"
+  },
+  "spotChecks": [
+    {
+      "pdfIndex": 9,
+      "arabicTextConfirmed": [
+        "مراجعة الكسور العادية"
+      ],
+      "relation": "Unit 5 lesson title",
+      "printedPageRef": null,
+      "pageRefStatus": "unverified_page_ref"
+    },
+    {
+      "pdfIndex": 55,
+      "arabicTextConfirmed": [
+        "الكسر العشري",
+        "الأجزاء من عشرة"
+      ],
+      "relation": "Unit 6 lesson title + subheading",
+      "printedPageRef": null,
+      "pageRefStatus": "unverified_page_ref"
+    },
+    {
+      "pdfIndex": 56,
+      "arabicTextConfirmed": [
+        "الأجزاء من مائة"
+      ],
+      "relation": "Subheading under Unit 6 lesson الكسر العشري",
+      "printedPageRef": null,
+      "pageRefStatus": "unverified_page_ref"
+    }
+  ],
+  "units": [
+    {
+      "unitNumber": 5,
+      "titleAr": "الوحدة الخامسة: الكسور العادية",
+      "tocPdfIndices": [
+        6
+      ],
+      "seedTopicIds": [
+        "g4_p2_t5"
+      ],
+      "lessons": [
+        {
+          "id": "g4p2-u05-l01",
+          "titleAr": "مراجعة الكسور العادية",
+          "tocPdfIndex": 6,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u05-l02",
+          "titleAr": "الكسور المتكافئة",
+          "tocPdfIndex": 6,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u05-l03",
+          "titleAr": "اختصار الكسور",
+          "tocPdfIndex": 6,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u05-l04",
+          "titleAr": "مقارنة الكسور",
+          "tocPdfIndex": 6,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u05-l05",
+          "titleAr": "ترتيب الكسور",
+          "tocPdfIndex": 6,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u05-l06",
+          "titleAr": "الكسور غير الحقيقية والأعداد الكسرية",
+          "tocPdfIndex": 6,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u05-l07",
+          "titleAr": "جمع الكسور المتحدة المقامات",
+          "tocPdfIndex": 6,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u05-l08",
+          "titleAr": "جمع كسرين مقام أحدهما يقبل القسمة على الآخر",
+          "tocPdfIndex": 6,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u05-l09",
+          "titleAr": "طرح كسرين مقام أحدهما يقبل القسمة على مقام الآخر",
+          "tocPdfIndex": 6,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u05-l10",
+          "titleAr": "تدريبات ومسائل على جميع الكسور",
+          "tocPdfIndex": 6,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u05-l11",
+          "titleAr": "تدريبات ومسائل على طرح الكسور",
+          "tocPdfIndex": 6,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u05-l12",
+          "titleAr": "مسائل تطبيقية",
+          "tocPdfIndex": 6,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u05-l13",
+          "titleAr": "اختبار الوحدة",
+          "tocPdfIndex": 6,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        }
+      ]
+    },
+    {
+      "unitNumber": 6,
+      "titleAr": "الوحدة السادسة: الكسور العشرية",
+      "tocPdfIndices": [
+        6,
+        7
+      ],
+      "seedTopicIds": [],
+      "lessons": [
+        {
+          "id": "g4p2-u06-l01",
+          "titleAr": "الكسر العشري",
+          "tocPdfIndex": 6,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ],
+          "seedTopicIds": [],
+          "subskills": [
+            {
+              "topicId": "g4_p2_t6",
+              "titleAr": "الأجزاء من عشرة"
+            },
+            {
+              "topicId": "g4_p2_t7",
+              "titleAr": "الأجزاء من مائة"
+            },
+            {
+              "topicId": "g4_p2_t8",
+              "titleAr": "الأعداد الكسرية في صورة كسور عشرية"
+            }
+          ]
+        },
+        {
+          "id": "g4p2-u06-l02",
+          "titleAr": "مقارنة وترتيب الكسور العشرية",
+          "tocPdfIndex": 6,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ],
+          "seedTopicIds": [
+            "g4_p2_t9"
+          ]
+        },
+        {
+          "id": "g4p2-u06-l03",
+          "titleAr": "جمع الكسور العشرية",
+          "tocPdfIndex": 6,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ],
+          "seedTopicIds": [
+            "g4_p2_t10"
+          ]
+        },
+        {
+          "id": "g4p2-u06-l04",
+          "titleAr": "طرح الكسور العشرية",
+          "tocPdfIndex": 6,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ],
+          "seedTopicIds": [
+            "g4_p2_t11"
+          ]
+        },
+        {
+          "id": "g4p2-u06-l05",
+          "titleAr": "تدريبات ومسائل على الجمع والطرح",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ],
+          "seedTopicIds": [
+            "g4_p2_t12"
+          ]
+        },
+        {
+          "id": "g4p2-u06-l06",
+          "titleAr": "مسائل تطبيقية",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ],
+          "seedTopicIds": [
+            "g4_p2_t13"
+          ]
+        },
+        {
+          "id": "g4p2-u06-l07",
+          "titleAr": "اختبار الوحدة",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ],
+          "seedTopicIds": [
+            "g4_p2_t14"
+          ]
+        }
+      ]
+    },
+    {
+      "unitNumber": 7,
+      "titleAr": "الوحدة السابعة: الهندسة",
+      "tocPdfIndices": [
+        7
+      ],
+      "seedTopicIds": [
+        "g4_p2_t3"
+      ],
+      "lessons": [
+        {
+          "id": "g4p2-u07-l01",
+          "titleAr": "أنواع الزوايا",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u07-l02",
+          "titleAr": "المستقيمات المتقاطعة والمتعامدة",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u07-l03",
+          "titleAr": "المستقيمات المتوازية",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u07-l04",
+          "titleAr": "خواص المستطيل ورسمه",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u07-l05",
+          "titleAr": "رسم المستطيل إذا علم طوله وعرضه",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u07-l06",
+          "titleAr": "خواص المربع ورسمه",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u07-l07",
+          "titleAr": "رسم المربع",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u07-l08",
+          "titleAr": "المثلثات وأنواعها",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u07-l09",
+          "titleAr": "تطابق المثلثات",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u07-l10",
+          "titleAr": "اختبار الوحدة",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        }
+      ]
+    },
+    {
+      "unitNumber": 8,
+      "titleAr": "الوحدة الثامنة: القياس",
+      "tocPdfIndices": [
+        7
+      ],
+      "seedTopicIds": [
+        "g4_p2_t4"
+      ],
+      "lessons": [
+        {
+          "id": "g4p2-u08-l01",
+          "titleAr": "وحدات الطول",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u08-l02",
+          "titleAr": "محيط الأشكال الهندسية",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u08-l03",
+          "titleAr": "محيط المستطيل",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u08-l04",
+          "titleAr": "محيط المربع",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u08-l05",
+          "titleAr": "المساحة ووحدات قياسها",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u08-l06",
+          "titleAr": "مساحة المستطيل والمربع",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u08-l07",
+          "titleAr": "التقويم الهجري التقويم الميلادي",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u08-l08",
+          "titleAr": "مسائل تطبيقية",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        },
+        {
+          "id": "g4p2-u08-l09",
+          "titleAr": "اختبار الوحدة",
+          "tocPdfIndex": 7,
+          "printedPageRef": null,
+          "pageRefStatus": "unverified_page_ref",
+          "manualReviewRequired": true,
+          "evidence": [
+            "toc_ocr_arabic_only"
+          ]
+        }
+      ]
+    }
+  ]
+}

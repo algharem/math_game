@@ -476,31 +476,37 @@ const List<CurriculumTopic> curriculumTopicSeed = [
       title: 'الحدوديات والمقادير الجبرية البسيطة والتعويض',
       unitName: 'الجبر',
       generationReady: true),
+  // Grade 7 Part 2 source PDF is not available locally. Park this topic until
+  // the official book can supply a page-verified mapping. Keep the id stable so
+  // saved exam selections are preserved.
   CurriculumTopic(
       id: 'g7_p2_t1',
       grade: 7,
       part: 2,
       title: 'حل المعادلات الخطية من الدرجة الأولى بمتغير واحد',
       unitName: 'الجبر',
-      generationReady: true),
+      generationReady: false),
   CurriculumTopic(
       id: 'g7_p2_t2',
       grade: 7,
       part: 2,
       title: 'الهندسة (الزوايا المتكاملة والمتباعدة، مجموع زوايا المثلث)',
-      unitName: 'الهندسة'),
+      unitName: 'الهندسة',
+      generationReady: false),
   CurriculumTopic(
       id: 'g7_p2_t3',
       grade: 7,
       part: 2,
       title: 'تطابق المثلثات وحالات التطابق',
-      unitName: 'الهندسة'),
+      unitName: 'الهندسة',
+      generationReady: false),
   CurriculumTopic(
       id: 'g7_p2_t4',
       grade: 7,
       part: 2,
       title: 'الإحصاء والاحتمالات (الوسط الحسابي، الوسيط، المنوال)',
-      unitName: 'الإحصاء'),
+      unitName: 'الإحصاء',
+      generationReady: false),
   // ───── GRADE 8 ─────
   CurriculumTopic(
       id: 'g8_p1_t1',

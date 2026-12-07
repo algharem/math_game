@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "grade": 4,
+    "part": 2,
+    "country": "اليمن",
+    "curriculum": "المنهج اليمني",
+    "unit": "الكسور العادية",
+    "unitId": "g4_p2_fractions",
+    "unitNumber": 5,
+    "textbookPages": "unverified_page_ref",
+    "verificationStatus": "unverified_page_ref",
+    "legacyClaims": {
+      "textbookPages": "٧–٥١"
+    },
+    "source": "كتاب الرياضيات للصف الرابع الأساسي — الجزء الثاني (الجمهورية اليمنية)، الوحدة الخامسة: الكسور العادية",
+    "generatedAt": "2026-11-16",
+    "questionCount": 5,
+    "description": "أسئلة تمارين على وحدة الكسور العادية للصف الرابع الابتدائي (الجزء الثاني) — جمع وطرح الكسور المتشابهة المقامات، الأعداد الكسرية، ترتيب الكسور، والمسائل اللفظية. الأرقام مكتوبة بالأرقام العربية الشرقية (٠-٩) لتطابق أسلوب الكتاب المدرسي اليمني. المراجع وأرقام الصفحات غير مؤكدة بصرياً وموسومة بـ unverified_page_ref."
+  },
+  "questions": [
+    {
+      "id": "g4_p2_fractions_001",
+      "unit": "الكسور العادية",
+      "lessonType": "جمع وطرح الكسور العادية",
+      "lessonReference": "unverified_page_ref",
+      "sourcePage": null,
+      "verificationStatus": "unverified_page_ref",
+      "legacyClaims": {
+        "lessonReference": "٥-٧",
+        "sourcePage": 31
+      },
+      "subtitle": "جمع كسرين متشابهَي المقامات",
+      "question": "أوجد ناتج الجمع: ٣/٧ + ٢/٧ = ؟",
+      "spokenText": "اجمع الكسرين: ثلاثة على سبعة زائد اثنين على سبعة",
+      "choices": ["٥/٧", "٦/٧", "٥/١٤", "١/٧"],
+      "correctAnswer": "٥/٧",
+      "explanation": "١) المقامان متساويان (٧)، فنُبقي المقام كما هو ولا نغيّره.\n٢) نجمع البسطين فقط: ٣ + ٢ = ٥.\n٣) الناتج: ٥/٧، وهو كسر حقيقي لأن البسط (٥) أصغر من المقام (٧).",
+      "skill": "جمع الكسور المتشابهة المقامات",
+      "difficulty": "سهل"
+    },
+    {
+      "id": "g4_p2_fractions_002",
+      "unit": "الكسور العادية",
+      "lessonType": "جمع وطرح الكسور العادية",
+      "lessonReference": "unverified_page_ref",
+      "sourcePage": null,
+      "verificationStatus": "unverified_page_ref",
+      "legacyClaims": {
+        "lessonReference": "٥-١٠",
+        "sourcePage": 41
+      },
+      "subtitle": "طرح كسرين متشابهَي المقامات",
+      "question": "أوجد ناتج الطرح: ٧/٩ − ٢/٩ = ؟",
+      "spokenText": "اطرح الكسرين: سبعة على تسعة ناقص اثنين على تسعة",
+      "choices": ["٥/٩", "٩/٩", "٥/١٨", "٤/٩"],
+      "correctAnswer": "٥/٩",
+      "explanation": "١) المقام المشترك (٩) يبقى كما هو في الطرح.\n٢) نطرح البسطين فقط: ٧ − ٢ = ٥.\n٣) الناتج: ٥/٩، ولا يمكن تبسيطه لأن ٥ و٩ لا يشتركان في أي عامل غير ١.",
+      "skill": "طرح الكسور المتشابهة المقامات",
+      "difficulty": "سهل"
+    },
+    {
+      "id": "g4_p2_fractions_003",
+      "unit": "الكسور العادية",
+      "lessonType": "الأعداد الكسرية",
+      "lessonReference": "unverified_page_ref",
+      "sourcePage": null,
+      "verificationStatus": "unverified_page_ref",
+      "legacyClaims": {
+        "lessonReference": "٥-٧",
+        "sourcePage": 33
+      },
+      "subtitle": "جمع عددين كسريين (جمع الأجزاء الصحيحة والكسرية)",
+      "question": "أوجد ناتج الجمع: ٢ و١/٥ + ١ و٣/٥ = ؟",
+      "spokenText": "اجمع العددين الكسريين: اثنين و واحد على خمسة زائد واحدا و ثلاثة على خمسة",
+      "choices": ["٣ و٤/٥", "٣ و٤/١٠", "٤ و٤/٥", "٢ و٤/٥"],
+      "correctAnswer": "٣ و٤/٥",
+      "explanation": "١) نجمع الأجزاء الصحيحة أولاً: ٢ + ١ = ٣.\n٢) نجمع الكسرين لأن مقامهما متساوٍ (٥): ١/٥ + ٣/٥ = ٤/٥.\n٣) بما أن ٤/٥ أصغر من ١ فلا يوجد «حمل» إلى الجزء الصحيح.\n٤) الناتج: ٣ و٤/٥.",
+      "skill": "جمع الأعداد الكسرية",
+      "difficulty": "متوسط"
+    },
+    {
+      "id": "g4_p2_fractions_004",
+      "unit": "الكسور العادية",
+      "lessonType": "ترتيب الكسور",
+      "lessonReference": "unverified_page_ref",
+      "sourcePage": null,
+      "verificationStatus": "unverified_page_ref",
+      "legacyClaims": {
+        "lessonReference": "٥-٥",
+        "sourcePage": 24
+      },
+      "subtitle": "ترتيب كسور متشابهة المقامات تصاعدياً",
+      "question": "رتّب الكسور التالية تصاعداً (من الأصغر إلى الأكبر): ٧/٨، ٣/٨، ٥/٨، ١/٨",
+      "spokenText": "رتب الكسور التالية من الأصغر إلى الأكبر: سبعة على ثمانية، ثلاثة على ثمانية، خمسة على ثمانية، واحدا على ثمانية",
+      "choices": [
+        "١/٨، ٣/٨، ٥/٨، ٧/٨",
+        "٧/٨، ٥/٨، ٣/٨، ١/٨",
+        "٣/٨، ١/٨، ٥/٨، ٧/٨",
+        "١/٨، ٥/٨، ٣/٨، ٧/٨"
+      ],
+      "correctAnswer": "١/٨، ٣/٨، ٥/٨، ٧/٨",
+      "explanation": "١) الكسور الأربعة لها المقام نفسه (٨)، لذلك يكفي مقارنة البسوط.\n٢) نقارن البسوط: ١ < ٣ < ٥ < ٧.\n٣) الترتيب التصاعدي هو: ١/٨ ثم ٣/٨ ثم ٥/٨ ثم ٧/٨.",
+      "skill": "ترتيب الكسور المتشابهة المقامات",
+      "difficulty": "متوسط"
+    },
+    {
+      "id": "g4_p2_fractions_005",
+      "unit": "الكسور العادية",
+      "lessonType": "المسائل اللفظية",
+      "lessonReference": "unverified_page_ref",
+      "sourcePage": null,
+      "verificationStatus": "unverified_page_ref",
+      "legacyClaims": {
+        "lessonReference": null,
+        "sourcePage": null
+      },
+      "subtitle": "مسألة كلامية على جمع وطرح الكسور",
+      "question": "قسّمت أمٌّ قالب حلوى إلى ٨ قطع متساوية، فأكل خالد ٣/٨ من القالب وأكلت سارة ٢/٨ منه. أيُّ كسرٍ يمثّل القطع المتبقية؟",
+      "spokenText": "قسّمت أم قالب حلوى إلى ثماني قطع متساوية، أكل خالد ثلاثة أثمان وأكلت سارة اثنين على ثمانية، فكم المتبقي؟",
+      "choices": ["٣/٨", "٥/٨", "١/٨", "٦/٨"],
+      "correctAnswer": "٣/٨",
+      "explanation": "١) القالب كامله يساوي ٨/٨ (ثمانية أثمان).\n٢) نحسب إجمالي المأكول: ٣/٨ + ٢/٨ = ٥/٨ (جمعنا البسطين وثبّتنا المقام).\n٣) نطرح المأكول من الكل: ٨/٨ − ٥/٨ = ٣/٨.\n٤) إذن القطع المتبقية هي ٣/٨ من القالب.",
+      "skill": "حل مسائل كلامية على الكسور",
+      "difficulty": "متوسط"
+    }
+  ]
+}

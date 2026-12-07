@@ -2,6 +2,16 @@
 
 A new Flutter project.
 
+## Curriculum source policy
+
+Official Yemeni Ministry of Education mathematics textbooks are the authoritative
+curriculum source. Curriculum work prioritizes accuracy, completeness, and source
+traceability over question volume. `generationReady` means a generator exists, not that
+content was verified against a book; only authored, page-referenced banks carry
+verification metadata. A local traceability audit is kept in
+`docs/curriculum_traceability_audit.md`. Never reset or migrate away existing student
+data when changing curriculum data.
+
 ## Development / testing student accounts
 
 Nine shared students (`student1` … `student9`, grades 1–9, password

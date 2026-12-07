@@ -37,12 +37,27 @@ migrate_working_dir/
 /build/
 
 # Local-only material kept out of the repository: source textbooks (large
-# PDFs), generated docs/coverage, extracted question banks and prompt notes.
+# PDFs), generated coverage, extracted question banks and prompt notes.
 /source_pdfs/
-/docs/
+/docs/*
 /coverage/
-/question_bank/
+/question_bank/*
 /prompts/
+
+# The audited fractions draft is versioned as evidence (its uncertain fields
+# are marked unverified_page_ref and its original claims kept in legacyClaims).
+# It is still NOT wired into generation.
+!/question_bank/grade4_part2_fractions.json
+
+# Curriculum traceability reports and the TOC-derived outline are versioned
+# evidence, not generated coverage. Keep them tracked inside docs/.
+!/docs/curriculum_traceability_audit.md
+!/docs/curriculum_upgrade_plan.md
+!/docs/curriculum_grade04_part2_toc_extraction.md
+!/docs/curriculum_grade04_part2_manual_review_worksheet.md
+!/docs/curriculum_grade04_part2_titles.json
+!/docs/grade4_part2_fractions_draft_audit.md
+!/docs/render_manual_review_pages.sh
 
 # Local archives and scratch bundles
 lib.tar.xz
